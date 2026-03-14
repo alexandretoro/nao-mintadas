@@ -1,0 +1,1 @@
+SECRET_KEY = "meu token de autenticação aqui"
